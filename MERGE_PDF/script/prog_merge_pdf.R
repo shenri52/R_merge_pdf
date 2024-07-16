@@ -28,13 +28,17 @@
 ##################################################################################
 
 
-#################### Chargement des librairies
-
-source("script/librairie.R")
-
 #################### Suppression des fichiers gitkeep
 
 source("script/suppression_gitkeep.R")
+
+#################### Nettoyage des dossiers
+
+source("script/nettoyage_dossier.R")
+
+#################### Chargement des librairies
+
+source("script/librairie.R")
 
 #################### Assemblage des pdf
 
